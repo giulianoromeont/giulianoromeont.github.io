@@ -8,7 +8,7 @@ title: Home
   <div class="profile-text">
     <h1>Giuliano Romeo</h1>
     <div class="profile-role">
-      Postdoctoral researcher at IRIF (CNRS) &middot; Paris
+      Postdoctoral researcher in Mathematics at IRIF (CNRS) &middot; Paris
     </div>
     <div class="links">
       <a href="https://github.com/giulianoromeont">GitHub</a>
