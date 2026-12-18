@@ -7,8 +7,8 @@ permalink: /publications/
 ## Publications
 
 1. <span class="pub-title">A novel formulation of the Relaxed Permuted Kernel Problem</span>
-   <span class="pub-meta">with G. D'Alconzo, A. Gangemi, L. Romano &middot; *Finite Fields and Their Applications* (2026)</span>
-   <span class="pub-links">[ePrint 2026/631](https://eprint.iacr.org/2026/631)</span>
+   <span class="pub-meta">with G. D'Alconzo, A. Gangemi, L. Romano &middot; *Finite Fields and Their Applications* 120 (2026), 102981</span>
+   <span class="pub-links">[DOI]([https://doi.org/10.1016/j.aim.2026.111080](https://doi.org/10.1016/j.ffa.2026.102981)) [ePrint 2026/631](https://eprint.iacr.org/2026/631)</span>
 
 2. <span class="pub-title">Universality criterion sets for quadratic forms over number fields</span>
    <span class="pub-meta">with V. Kala, J. Krásenský &middot; *Advances in Mathematics* 500 (2026), 111080</span>
