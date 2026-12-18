@@ -6,6 +6,9 @@ permalink: /talks/
 
 ### 2026
 
+- <span class="date">Dec 15</span> &middot; *Some ergodic aspects of continued fractions over $p$-adic numbers*  
+  Séminaire SymPA, LAMFA, Amiens, France &middot; [link](https://www.lamfa.u-picardie.fr/SymPA/seminaire/2026)
+
 - <span class="date">Sep 24</span> &middot; *Criterion sets and escalations for quadratic forms over number fields*  
   Tenth Number Theory Meeting, Torino, Italy &middot; [link](https://ntmeeting.polito.it/10th_number_theory_meeting)
 
